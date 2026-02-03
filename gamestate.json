@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "campaign": "Stars Without Number: Tactical Operations",
+    "last_session": null,
+    "session_count": 0,
+    "mission_count": 0
+  },
+  "commander": {
+    "name": "Commander",
+    "leadership": 2
+  },
+  "army_roster": [
+    {
+      "id": "alpha_squad",
+      "name": "Alpha Squad",
+      "type": "Infantry",
+      "models": { "current": 10, "max": 10 },
+      "stats": { "M": "6\"", "WS": "4+", "BS": "4+", "S": 3, "T": 3, "W": 1, "A": 1, "Ld": 7, "Sv": "5+" },
+      "weapons": ["Lasgun", "Sergeant w/ Chainsword"],
+      "keywords": ["INFANTRY", "CORE"],
+      "status": "operational"
+    },
+    {
+      "id": "bravo_squad",
+      "name": "Bravo Squad",
+      "type": "Infantry",
+      "models": { "current": 10, "max": 10 },
+      "stats": { "M": "6\"", "WS": "4+", "BS": "4+", "S": 3, "T": 3, "W": 1, "A": 1, "Ld": 7, "Sv": "5+" },
+      "weapons": ["Lasgun", "Sergeant w/ Chainsword"],
+      "keywords": ["INFANTRY", "CORE"],
+      "status": "operational"
+    }
+  ],
+  "reinforcement_pool": { "infantry": 0, "specialist": 0, "heavy": 0 },
+  "available_unit_types": ["Infantry Squad"],
+  "mission": null,
+  "contacts": {
+    "sector_command": {
+      "name": "Sector Command",
+      "disposition": "neutral",
+      "favor": 0,
+      "provides": ["Infantry reinforcements"]
+    }
+  },
+  "campaign_log": []
+}
